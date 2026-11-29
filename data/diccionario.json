@@ -1,0 +1,1010 @@
+[
+  {
+    "nombre": "Miedo",
+    "familia": "Miedo",
+    "categoria_afectiva": "Emoción básica",
+    "que_es": "Reacción automática y adaptativa de supervivencia ante la percepción de una amenaza o peligro real o imaginado.",
+    "pensamiento": "\"Estoy en peligro\", \"Algo malo va a ocurrir y no sé si tengo recursos para afrontarlo\". Evaluación cognitiva de amenaza (Lazarus).",
+    "fisiologia": "Activación del sistema nervioso simpático: taquicardia, respiración rápida y superficial, sudoración fría, tensión muscular y sensación de vacío en el estómago.",
+    "conducta": "Impulso de huida, evitación del estímulo, búsqueda de protección o respuesta de congelamiento (parálisis)."
+  },
+  {
+    "nombre": "Enojo",
+    "familia": "Enojo",
+    "categoria_afectiva": "Emoción básica",
+    "que_es": "Reacción automática de defensa ante una injusticia percibida, una invasión de límites o un obstáculo hacia una meta.",
+    "pensamiento": "\"Esto es injusto\", \"Están cruzando mis límites\" o \"Las cosas no deberían ser así\". Evaluación de ofensa o bloqueo.",
+    "fisiologia": "Aumento del flujo sanguíneo hacia extremidades y rostro (sensación de calor), tensión en mandíbula y puños, aceleración cardíaca y respiración agitada.",
+    "conducta": "Alzar la voz, confrontar, defender un límite, discutir o sentir el impulso de golpear o apartar el obstáculo."
+  },
+  {
+    "nombre": "Tristeza",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Emoción básica",
+    "que_es": "Reacción automática ante una pérdida significativa o fracaso, orientada a conservar energía y buscar apoyo.",
+    "pensamiento": "\"Perdí algo valioso\", \"Las cosas ya no serán igual\" o \"Esto me duele y no puedo revertirlo\". Evaluación de pérdida irrevocable.",
+    "fisiologia": "Disminución de la activación fisiológica: pesadez corporal, fatiga, opresión en el pecho, nudo en la garganta y lagrimeo.",
+    "conducta": "Aislamiento temporal, llanto, reducción de la actividad diaria, postura encorvada y búsqueda de consuelo o introspección."
+  },
+  {
+    "nombre": "Alegría",
+    "familia": "Alegría",
+    "categoria_afectiva": "Emoción básica",
+    "que_es": "Reacción automática ante el logro de una meta o un estímulo favorable para el bienestar personal.",
+    "pensamiento": "\"Logré algo importante\", \"Estoy a salvo y esto es bueno para mí\". Evaluación de progreso o ganancia.",
+    "fisiologia": "Sensación de ligereza corporal, calidez en el pecho, aumento de energía vital, relajación de la tensión y activación facial (sonrisa genuina).",
+    "conducta": "Sonreír, reír, acercarse a otras personas, celebrar, compartir la experiencia y mantener conductas que prolonguen el bienestar."
+  },
+  {
+    "nombre": "Sorpresa",
+    "familia": "Sorpresa",
+    "categoria_afectiva": "Emoción básica",
+    "que_es": "Reacción automática y muy breve ante un estímulo súbito o inesperado, diseñada para reorientar la atención.",
+    "pensamiento": "\"¡No esperaba esto!\", \"¿Qué acaba de pasar?\". Interrupción momentánea del procesamiento habitual para evaluar lo nuevo.",
+    "fisiologia": "Sobresalto breve, elevación de cejas, apertura ocular, pausa momentánea en la respiración y aumento súbito del estado de alerta.",
+    "conducta": "Detener la actividad en curso, orientar la mirada hacia el estímulo y buscar información rápida para decidir cómo reaccionar."
+  },
+  {
+    "nombre": "Asco",
+    "familia": "Asco",
+    "categoria_afectiva": "Emoción básica",
+    "que_es": "Reacción automática de repulsión orientada a proteger el organismo o la integridad moral frente a algo contaminante o dañino.",
+    "pensamiento": "\"Esto es desagradable, tóxico o va en contra de mis valores\". Evaluación de contaminación física o transgresión moral.",
+    "fisiologia": "Activación parasimpática gástrica: náusea, estómago revuelto, arrugamiento de la nariz, retracción del labio superior y tensión en la garganta.",
+    "conducta": "Alejarse físicamente, apartar el objeto o situación, hacer gestos de desagrado o rechazar el contacto."
+  },
+  {
+    "nombre": "Ansiedad",
+    "familia": "Miedo",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Miedo + pensar en el futuro).",
+    "pensamiento": "\"¿Y si pasa algo malo más al rato o mañana y no puedo controlarlo?\" o \"Siento que algo va a salir mal\".",
+    "fisiologia": "Tensión constante en los hombros o manos, nudo en el estómago, dificultad para respirar profundo y cansancio mental.",
+    "conducta": "Preocuparte en exceso, mover los pies o las manos sin parar, darle vueltas al mismo tema o evitar ir a lugares por miedo."
+  },
+  {
+    "nombre": "Nostalgia",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Tristeza leve + alegría por un recuerdo).",
+    "pensamiento": "\"Qué bonita época aquella, me hace feliz recordarlo pero me da un poco de tristeza que ya no esté\".",
+    "fisiologia": "Suspiros, una opresión muy suave o cálida en el pecho, y a veces una media sonrisa.",
+    "conducta": "Mirar fotos viejas, aislarte un ratito para pensar, escuchar música del pasado o platicar anécdotas."
+  },
+  {
+    "nombre": "Frustración",
+    "familia": "Enojo",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Empieza como emoción de enojo y se vuelve sentimiento al no poder cambiar algo).",
+    "pensamiento": "\"Por más que me esfuerzo, las cosas no me salen como yo quiero\" o \"No puedo avanzar y estoy atascado\".",
+    "fisiologia": "Calor en la cara, tensión en los brazos, ganas de apretar los dientes y un nivel de energía atorado.",
+    "conducta": "Quejarte en voz alta, soltar las cosas de golpe, suspirar de enojo, o rendirte y dejar la tarea a la mitad."
+  },
+  {
+    "nombre": "Culpa",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Tristeza + creencia de haber hecho daño).",
+    "pensamiento": "\"Hice algo mal\", \"Lastimé a alguien\" o \"No debí haber dicho eso, es mi responsabilidad\".",
+    "fisiologia": "Pesadez en el estómago, mirada hacia abajo, sensación de tener una \"piedra\" cargando y nudo en la garganta.",
+    "conducta": "Pedir perdón muchas veces, tratar de compensar el error, esconderte o evitar hacer contacto visual con los demás."
+  },
+  {
+    "nombre": "Inseguridad",
+    "familia": "Miedo",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Miedo + dudar de ti mismo).",
+    "pensamiento": "\"No soy lo suficientemente bueno para esto\", \"Me van a juzgar\" o \"Voy a hacer el ridículo\".",
+    "fisiologia": "Temblor sutil en las manos o en la voz, encoger los hombros para hacerte \"chiquito\" y sudor en las manos.",
+    "conducta": "Dudar mucho antes de hablar o actuar, quedarte callado, no participar, o buscar que los demás te aprueben todo el tiempo."
+  },
+  {
+    "nombre": "Decepción",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Tristeza + sorpresa al romperse una ilusión).",
+    "pensamiento": "\"Esperaba mucho más de esta persona o de esta situación, y me falló\".",
+    "fisiologia": "Sensación de vacío repentino, sentir que la energía del cuerpo se \"cae\" de golpe y pesadez general.",
+    "conducta": "Alejarte de la persona o situación, perder el interés de golpe, dejar de esforzarte en eso y volverte más distante."
+  },
+  {
+    "nombre": "Irritación",
+    "familia": "Enojo",
+    "categoria_afectiva": "Estado de ánimo",
+    "que_es": "(Un enojo pequeño pero constante).",
+    "pensamiento": "\"Todo me molesta hoy, no tengo paciencia para aguantar a nadie ni nada\".",
+    "fisiologia": "Piel \"sensible\", tensión rápida ante cualquier ruido, respiración corta y no poder estar quieto.",
+    "conducta": "Contestar de forma seca o cortante, hacer gestos de fastidio con la cara, soltar aire fuerte por la boca (resoplar) o querer estar a solas para no terminar peleando."
+  },
+  {
+    "nombre": "Melancolía",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Estado de ánimo",
+    "que_es": "(Una tristeza profunda y duradera).",
+    "pensamiento": "\"Siento un vacío grande por algo que ya no está, y no sé cómo llenarlo\" o \"Nada me motiva\".",
+    "fisiologia": "Pesadez en todo el cuerpo, lentitud extrema, falta de apetito y ganas de llorar muy fáciles de activar.",
+    "conducta": "Mirar a un punto fijo sin hablar, dormir de más, escuchar música triste o no querer salir de tu cuarto."
+  },
+  {
+    "nombre": "Tranquilidad",
+    "familia": "Alegría",
+    "categoria_afectiva": "Estado de ánimo",
+    "que_es": "(Alegría suave + sensación de seguridad) al estar en un estado donde el cuerpo y la mente se sienten a salvo.",
+    "pensamiento": "\"Todo está en orden y no hay ninguna amenaza así que puedo bajar la guardia.\"",
+    "fisiologia": "Músculos totalmente sueltos con una respiración muy lenta y un ritmo cardíaco bajo.",
+    "conducta": "Quedarte quieto para descansar y disfrutar el momento presente sin hacer nada con prisa."
+  },
+  {
+    "nombre": "Orgullo",
+    "familia": "Alegría",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Alegría inmensa + admiración propia) que surge por la valoración positiva después de conseguir un logro.",
+    "pensamiento": "\"Me esforcé muchísimo y el resultado es muy bueno así que merezco este reconocimiento.\"",
+    "fisiologia": "Sensación de grandeza con un calor ligero y agradable en el pecho además de mucha soltura corporal.",
+    "conducta": "Caminar con seguridad mientras sonríes para compartir tu éxito con otros y aceptar cumplidos."
+  },
+  {
+    "nombre": "Apatía",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Estado de ánimo",
+    "que_es": "(Tristeza + aburrimiento) que provoca una desconexión total hacia tu entorno por falta de interés.",
+    "pensamiento": "\"Absolutamente nada de esto me importa o me interesa y no tiene ningún sentido para mí.\"",
+    "fisiologia": "Pesadez leve con baja energía y un cuerpo flojo acompañado de mirada perdida y bostezos.",
+    "conducta": "Buscar distracciones rápidas en el celular o suspirar para terminar abandonando la tarea y cambiar de tema."
+  },
+  {
+    "nombre": "Rechazo",
+    "familia": "Asco",
+    "categoria_afectiva": "Disposición / actitud afectiva",
+    "que_es": "(Asco + enojo leve) al evaluar que una situación o persona cruza tus límites y decides apartarte.",
+    "pensamiento": "\"No quiero esto cerca de mí porque no me hace bien o va en contra de mis valores y prefiero marcar mi distancia.\"",
+    "fisiologia": "Tensión en la mandíbula con un ligero malestar estomacal y una postura corporal bastante rígida o a la defensiva.",
+    "conducta": "Poner una barrera física o verbal para alejarte de la situación o decir que no de forma muy clara cruzando los brazos."
+  },
+  {
+    "nombre": "Confusión",
+    "familia": "Sorpresa",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Sorpresa + falta de claridad) al enfrentarte a información que no encaja con lo que ya sabías, dejándote sin saber cómo reaccionar.",
+    "pensamiento": "\"No entiendo en absoluto qué está pasando aquí, las piezas no me cuadran y no tengo idea de qué decisión tomar al respecto.\"",
+    "fisiologia": "Tensión leve pero constante en la frente (ceño fruncido), ligera pesadez mental y una sensación de que tus pensamientos van \"a cámara lenta\".",
+    "conducta": "Quedarte callado y quieto analizando las cosas, hacer preguntas constantes para aclarar el panorama o rascarte la cabeza mientras buscas una respuesta."
+  },
+  {
+    "nombre": "Aburrimiento",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Estado de ánimo",
+    "que_es": "(Tristeza leve + falta de estímulo) al sentir que la situación actual no te aporta nada interesante o valioso en ese momento.",
+    "pensamiento": "\"No hay absolutamente nada que me interese aquí, esto es una pérdida de tiempo y quisiera estar haciendo cualquier otra cosa.\"",
+    "fisiologia": "Cuerpo pesado y sin energía, párpados caídos, bostezos constantes y una sensación de incomodidad muscular por no saber cómo sentarte.",
+    "conducta": "Buscar el celular inmediatamente para distraerte, mirar el reloj a cada rato, cambiar de postura frecuentemente o desconectarte de la plática."
+  },
+  {
+    "nombre": "Desesperación",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Tristeza profunda + miedo intenso) al sentir que has agotado todas tus opciones y crees que la situación negativa ya no tiene solución.",
+    "pensamiento": "\"Ya intenté todo lo que estaba en mis manos, nada funciona y siento que estoy completamente atrapado en esto sin salida.\"",
+    "fisiologia": "Presión muy fuerte y dolorosa en el pecho, respiración entrecortada, nudo en la garganta y una sensación de vacío en la boca del estómago.",
+    "conducta": "Llorar de forma inconsolable, jalarte el cabello, caminar de un lado a otro sin rumbo, o pedir ayuda de manera urgente e insistente."
+  },
+  {
+    "nombre": "Optimismo",
+    "familia": "Alegría",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Alegría + esperanza) al enfocarte en los aspectos positivos de una situación y creer firmemente que el futuro traerá cosas buenas.",
+    "pensamiento": "\"Aunque haya dificultades ahorita, sé que el resultado será favorable, las cosas van a mejorar y tengo la capacidad para salir adelante.\"",
+    "fisiologia": "Mucha ligereza en el cuerpo, relajación muscular general, respiración amplia y una sensación cálida de energía que sube por el pecho.",
+    "conducta": "Hablar de tus planes con una sonrisa, hacer bromas, animar a las personas a tu alrededor y comenzar tareas nuevas con mucha motivación."
+  },
+  {
+    "nombre": "Asombro",
+    "familia": "Sorpresa",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Sorpresa + alegría profunda) al presenciar algo que supera tus expectativas, ya sea por su belleza, tamaño o impacto positivo.",
+    "pensamiento": "\"Esto es simplemente increíble, nunca había visto algo tan maravilloso y me siento afortunado de estarlo presenciando.\"",
+    "fisiologia": "Una pequeña sacudida de energía, los ojos se abren al máximo, la mandíbula se relaja (boca entreabierta) y la respiración se detiene por un microsegundo.",
+    "conducta": "Quedarte inmóvil observando fijamente para no perderte ningún detalle, exclamar palabras de sorpresa (\"¡Wow!\") y acercarte para ver mejor."
+  },
+  {
+    "nombre": "Humillación",
+    "familia": "Miedo",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Miedo + tristeza social profunda) al percibir que tu dignidad o valor han sido atacados frente a los demás, haciéndote sentir inferior.",
+    "pensamiento": "\"Todos me están juzgando, quedé en completo ridículo y no valgo nada frente a las miradas burlonas de los demás.\"",
+    "fisiologia": "Un golpe de calor intenso que sube a las mejillas y orejas, sudoración fría en las manos y un hueco repentino y doloroso en el estómago.",
+    "conducta": "Agachar la cabeza inmediatamente, taparte la cara, evitar el contacto visual a toda costa o salir corriendo del lugar para desaparecer."
+  },
+  {
+    "nombre": "Celos",
+    "familia": "Enojo",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Enojo + miedo a la pérdida) al percibir una amenaza real o imaginaria de que alguien más va a quitarte el cariño o el lugar que tienes.",
+    "pensamiento": "\"Esa persona quiere quitarme lo que es mío o el lugar que tanto me costó ganar, y si me descuido me van a reemplazar.\"",
+    "fisiologia": "Estómago muy tenso, mandíbula apretada, aumento rápido del ritmo cardíaco y una sensación de \"ardor\" en el pecho.",
+    "conducta": "Vigilar constantemente a la otra persona, hacer interrogatorios con tono de desconfianza, revisar cosas privadas o lanzar miradas de desaprobación."
+  },
+  {
+    "nombre": "Agresivo",
+    "familia": "Enojo",
+    "categoria_afectiva": "Disposición / actitud afectiva",
+    "que_es": "(Enojo intenso + impulso de ataque) al sentir que debes defenderte o imponer tu voluntad destruyendo la barrera que se interpone.",
+    "pensamiento": "\"No voy a permitir que me hagan esto, tengo que demostrar quién manda y quitar este obstáculo de mi camino a como dé lugar.\"",
+    "fisiologia": "Cuerpo totalmente rígido e inclinado hacia adelante, respiración ruidosa y rápida, calor extremo en todo el cuerpo y \"visión de túnel\".",
+    "conducta": "Levantar mucho la voz, apretar los puños, invadir el espacio personal del otro, golpear objetos o usar palabras hirientes intencionalmente."
+  },
+  {
+    "nombre": "Evasivo",
+    "familia": "Asco",
+    "categoria_afectiva": "Disposición / actitud afectiva",
+    "que_es": "(Disgusto + miedo sutil) al enfrentarte a una situación incómoda o dolorosa que prefieres esquivar para no lidiar con el malestar.",
+    "pensamiento": "\"No quiero hablar de esto, es demasiado incómodo y prefiero fingir que el problema no existe para no sentirme mal.\"",
+    "fisiologia": "Sensación de urgencia o prisa interna, incomodidad física que te hace moverte en la silla y aceleración leve del corazón.",
+    "conducta": "Cambiar de tema de forma brusca, hacer una broma para desviar la atención, dar excusas para irte del lugar o ignorar preguntas directas."
+  },
+  {
+    "nombre": "Valiente",
+    "familia": "Alegría",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Miedo + Seguridad) al decidir enfrentar una amenaza porque consideras que el objetivo es más importante que el peligro.",
+    "pensamiento": "\"Tengo miedo y sé que es difícil pero tengo la capacidad para enfrentarlo y salir adelante.\"",
+    "fisiologia": "Pecho expandido con respiración profunda y el corazón latiendo fuerte pero de forma controlada.",
+    "conducta": "Dar un paso al frente manteniendo contacto visual y hablando con voz firme a pesar de la tensión."
+  },
+  {
+    "nombre": "Amoroso",
+    "familia": "Alegría",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Alegría + Intimidad) al sentir una conexión profunda y un deseo genuino de cuidar a otra persona o ser.",
+    "pensamiento": "\"Esta persona es muy especial e importante para mí y quiero que esté a salvo y sea inmensamente feliz.\"",
+    "fisiologia": "Calor muy agradable en el pecho y el rostro acompañado de una sensación de completa relajación muscular.",
+    "conducta": "Abrazar fuertemente a alguien, acariciar, decir palabras de afirmación o buscar cercanía física y emocional."
+  },
+  {
+    "nombre": "Abrumado",
+    "familia": "Miedo",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Miedo + Sorpresa + Ansiedad) al percibir que las demandas del entorno superan por completo tus recursos y tu energía.",
+    "pensamiento": "\"Son demasiadas cosas al mismo tiempo, no puedo procesar todo esto y siento que voy a colapsar ahora mismo.\"",
+    "fisiologia": "Pesadez grave en la cabeza con una respiración muy corta, visión ligeramente borrosa y mucha tensión en los hombros.",
+    "conducta": "Paralizarte sin saber por dónde empezar la tarea, llorar de saturación o alejarte del lugar para buscar silencio urgente."
+  },
+  {
+    "nombre": "Vulnerable",
+    "familia": "Miedo",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Miedo + Tristeza leve) al estar en una posición donde sientes que puedes ser herido emocionalmente sin tener defensas.",
+    "pensamiento": "\"Estoy completamente expuesto en este lugar y si alguien decide lastimarme no tendré cómo protegerme.\"",
+    "fisiologia": "Sensación de pequeñez física general, encogimiento del pecho y una sensibilidad a flor de piel ante cualquier estímulo.",
+    "conducta": "Hablar con un tono de voz bajito, cruzar los brazos como para abrazarte a ti mismo o pedir protección directamente."
+  },
+  {
+    "nombre": "Hostil",
+    "familia": "Enojo",
+    "categoria_afectiva": "Disposición / actitud afectiva",
+    "que_es": "(Enojo + Disgusto) al adoptar una postura permanente de rechazo y ataque preventivo hacia las personas de tu entorno.",
+    "pensamiento": "\"Todos aquí son mis enemigos o me quieren hacer daño así que voy a atacar yo primero para defenderme de ellos.\"",
+    "fisiologia": "Mandíbula apretada permanentemente con una mirada penetrante y el cuerpo inclinado hacia adelante a la defensiva.",
+    "conducta": "Contestar con sarcasmo o crueldad constante, hacer gestos de desprecio y buscar pleito por cualquier provocación mínima."
+  },
+  {
+    "nombre": "Resentido",
+    "familia": "Enojo",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Enojo + Tristeza prolongada) al revivir mentalmente una injusticia o herida del pasado que no se ha perdonado.",
+    "pensamiento": "\"Me hicieron mucho daño en el pasado, fue muy injusto y no merecen que lo olvide ni que los perdone nunca.\"",
+    "fisiologia": "Tensión intensa en la nuca y un ardor sordo en el pecho cada vez que ese recuerdo doloroso viene a la mente.",
+    "conducta": "Evitar a la persona que te lastimó a toda costa, lanzar indirectas pasivo-agresivas o negarte a cooperar con ellos."
+  },
+  {
+    "nombre": "Atónito",
+    "familia": "Sorpresa",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Sorpresa extrema + Confusión) al recibir un impacto tan grande e inesperado que tu mente se bloquea temporalmente.",
+    "pensamiento": "\"Esto no puede estar pasando en la vida real, mi cerebro no procesa esta información y no sé qué decir al respecto.\"",
+    "fisiologia": "Congelamiento total de los músculos del cuerpo, boca abierta sin poder articular palabra y ojos fijos en el vacío.",
+    "conducta": "Quedarte literalmente como estatua de piedra, dejar caer lo que tienes en las manos o tartamudear al intentar hablar."
+  },
+  {
+    "nombre": "Devastado",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Tristeza extrema + Sorpresa) al enfrentar una pérdida tan masiva y repentina que destruye todo tu sentido de seguridad.",
+    "pensamiento": "\"Perdí lo más importante que tenía, mi mundo se acaba de derrumbar y este dolor es completamente insoportable.\"",
+    "fisiologia": "Sensación de que te falta el aire para respirar, debilidad en las rodillas y un dolor casi físico en la zona del corazón.",
+    "conducta": "Caer de rodillas al piso, llorar a gritos sin poder contenerte, taparte la cara con ambas manos o mecerte sobre ti mismo."
+  },
+  {
+    "nombre": "Aterrado",
+    "familia": "Miedo",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Miedo llevado al máximo límite) al percibir una amenaza de daño catastrófico que consideras inevitable.",
+    "pensamiento": "\"Me van a destruir irremediablemente y no hay absolutamente nada que yo pueda hacer para evitar este final.\"",
+    "fisiologia": "Hiperventilación extrema con una palidez absoluta en el rostro, temblor incontrolable en todo el cuerpo y pupilas dilatadas.",
+    "conducta": "Gritar de forma muy aguda, correr desesperadamente sin mirar hacia dónde vas o entrar en un estado de shock total."
+  },
+  {
+    "nombre": "Solitario",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Tristeza + Miedo al rechazo) al percibir una desconexión afectiva total con los demás y creer que a nadie le importas.",
+    "pensamiento": "\"Nadie me acompaña en este proceso, a nadie le importo realmente y estoy completamente solo en el mundo.\"",
+    "fisiologia": "Vacío muy frío en el estómago y el pecho, pesadez profunda en los hombros y ganas constantes de llorar sin razón.",
+    "conducta": "Aislarte físicamente en tu cuarto, abrazar una almohada con fuerza, revisar el celular esperando un mensaje o mirar por la ventana."
+  },
+  {
+    "nombre": "Juguetón",
+    "familia": "Alegría",
+    "categoria_afectiva": "Estado de ánimo",
+    "que_es": "(Alegría + exceso de energía) al estar en un ambiente seguro que te invita a soltarte, interactuar y explorar sin miedo a equivocarte.",
+    "pensamiento": "\"Quiero divertirme, no hay que tomarse las cosas tan en serio en este momento y puedo relajarme por completo.\"",
+    "fisiologia": "Cosquilleo en el estómago, mucha energía en brazos y piernas, ligereza corporal y una sonrisa que sale sola.",
+    "conducta": "Hacer bromas, reír fuerte, invitar a otros a participar en una actividad dinámica o moverte con mucha soltura."
+  },
+  {
+    "nombre": "Inspirado",
+    "familia": "Alegría",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Alegría + asombro) al conectar con una idea, persona o situación que despierta tu creatividad y tus ganas de actuar.",
+    "pensamiento": "\"Esto es increíble, tengo una gran idea y siento mucha motivación para crear o empezar algo nuevo ahora mismo.\"",
+    "fisiologia": "Expansión en el pecho, energía mental muy enfocada, respiración profunda y una sensación de \"despertar\".",
+    "conducta": "Escribir o dibujar de inmediato, hablar muy rápido sobre tus ideas, planear proyectos o sonreír mientras piensas."
+  },
+  {
+    "nombre": "Deprimido",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Estado de ánimo",
+    "que_es": "(Tristeza profunda + apatía prolongada) al creer que no hay esperanza de mejorar y que el sufrimiento emocional es permanente.",
+    "pensamiento": "\"Nada tiene sentido, no sirvo para nada y las cosas jamás van a cambiar por más que yo me esfuerce.\"",
+    "fisiologia": "Pesadez extrema en todo el cuerpo, fatiga constante aunque hayas dormido bien, y un vacío permanente en el pecho.",
+    "conducta": "Llorar sin motivo aparente, descuidar tu higiene personal, dormir en exceso y aislarte por completo del mundo."
+  },
+  {
+    "nombre": "Abandonado",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Percepción interpersonal",
+    "que_es": "Interpretación social que activa tristeza: (Tristeza + miedo a la soledad) al percibir que las personas importantes para ti te han dejado solo cuando más las necesitabas.",
+    "pensamiento": "\"Se fueron y me dejaron aquí, a nadie le importo lo suficiente como para quedarse a mi lado a apoyarme.\"",
+    "fisiologia": "Frío intenso en el pecho, un nudo doloroso en la garganta y una sensación de vulnerabilidad extrema en todo el cuerpo.",
+    "conducta": "Abrazarte a ti mismo, buscar desesperadamente señales de afecto en el celular, llorar en silencio o aferrarte a recuerdos."
+  },
+  {
+    "nombre": "Crítico",
+    "familia": "Enojo",
+    "categoria_afectiva": "Disposición / actitud afectiva",
+    "que_es": "(Disgusto + enojo leve) al evaluar constantemente los errores de los demás o de una situación porque no cumplen tus estándares.",
+    "pensamiento": "\"Esto está mal hecho, esa persona es incompetente y yo sé exactamente cómo deberían ser las cosas en realidad.\"",
+    "fisiologia": "Tensión en el entrecejo, postura muy rígida y una sensación de superioridad o firmeza en el pecho.",
+    "conducta": "Señalar los defectos en voz alta, corregir a los demás sin que te lo pidan, cruzar los brazos o negar con la cabeza."
+  },
+  {
+    "nombre": "Amenazado",
+    "familia": "Miedo",
+    "categoria_afectiva": "Percepción interpersonal",
+    "que_es": "Interpretación social que activa miedo: (Miedo + estado de alerta) al detectar que alguien o algo tiene la intención directa de causarte un daño físico, social o emocional.",
+    "pensamiento": "\"Esta persona me quiere lastimar o quiere destruir lo que he construido, y estoy en peligro real e inminente.\"",
+    "fisiologia": "Adrenalina recorriendo el cuerpo, corazón latiendo muy rápido, sudoración y tensión muscular lista para reaccionar.",
+    "conducta": "Retroceder un paso, poner las manos al frente como escudo, buscar salidas con la mirada o preparar una postura de defensa."
+  },
+  {
+    "nombre": "Herido",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Tristeza + decepción profunda) al recibir un trato injusto, cruel o de traición por parte de alguien en quien tú confiabas plenamente.",
+    "pensamiento": "\"Me lastimaron profundamente, no merecía que me trataran de esta manera y siento que traicionaron mi confianza.\"",
+    "fisiologia": "Punzada aguda o \"dolor roto\" en el centro del pecho, debilidad en las extremidades y un nudo muy apretado en la garganta.",
+    "conducta": "Llorar con mucho sentimiento, llevarte las manos al pecho, alejarte inmediatamente de la persona que te lastimó o quedarte sin palabras."
+  },
+  {
+    "nombre": "Sumiso",
+    "familia": "Miedo",
+    "categoria_afectiva": "Disposición / actitud afectiva",
+    "que_es": "(Miedo + sensación de inferioridad) al creer que la otra persona tiene todo el poder y debes obedecer para evitar un castigo o rechazo.",
+    "pensamiento": "\"Si no hago exactamente lo que me dicen, se van a enojar y me irá muy mal, así que mejor me rindo y obedezco.\"",
+    "fisiologia": "Hombros encogidos, opresión en la garganta que te impide hablar fuerte y temblor sutil en las manos o las piernas.",
+    "conducta": "Bajar la mirada constantemente, asentir a todo sin cuestionar, hablar en voz muy bajita o dejar que otros decidan por ti."
+  },
+  {
+    "nombre": "Insignificante",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Tristeza + vergüenza profunda) al evaluarte a ti mismo como alguien sin valor, sin importancia o invisible para el resto del mundo.",
+    "pensamiento": "\"Yo no valgo nada, nadie notaría si yo no estuviera aquí y mis opiniones realmente no le importan a nadie.\"",
+    "fisiologia": "Sensación de encogimiento físico (como si te hicieras pequeñito), pesadez en los hombros y vacío doloroso en el estómago.",
+    "conducta": "Evitar llamar la atención, sentarte en los rincones, no opinar en las pláticas o aceptar malos tratos sin defenderte."
+  },
+  {
+    "nombre": "Perplejo",
+    "familia": "Sorpresa",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Sorpresa máxima + confusión intensa) al encontrarte con una situación tan ilógica o absurda que tu mente no sabe cómo procesarla.",
+    "pensamiento": "\"¿Pero qué acaba de pasar? Esto no tiene absolutamente ningún sentido lógico y no sé ni por dónde empezar a entenderlo.\"",
+    "fisiologia": "Tensión en la frente, parpadeo constante, respiración contenida por unos segundos y una sensación de \"pausa\" mental.",
+    "conducta": "Ladear la cabeza, fruncir el ceño, rascarte la cabeza o preguntar en voz alta \"¿Qué?\" repetidas veces buscando respuestas."
+  },
+  {
+    "nombre": "Avergonzado",
+    "familia": "Miedo",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Tristeza + miedo social) al sentir que tus defectos quedaron expuestos frente a otros y crees que te van a rechazar por ello.",
+    "pensamiento": "\"Todos se dieron cuenta de mi error y ahora van a pensar que soy un tonto o me van a dejar de lado.\"",
+    "fisiologia": "Calor muy intenso que sube por el cuello y la cara acompañado de un nudo en el estómago y tensión en los hombros.",
+    "conducta": "Bajar la mirada rápidamente e intentar hacerte bolita o salir del lugar para que nadie más te siga viendo."
+  },
+  {
+    "nombre": "Enfurecido",
+    "familia": "Enojo",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Enojo al máximo nivel) al sentir que se ha cometido una injusticia imperdonable que atenta directamente contra tu integridad.",
+    "pensamiento": "\"Esto es una falta de respeto total y no voy a permitir que se salgan con la suya bajo ninguna circunstancia.\"",
+    "fisiologia": "Respiración muy agitada con calor extremo en el pecho y la cara además de sentir que los músculos están a punto de estallar.",
+    "conducta": "Gritar con mucha fuerza apretando los puños y los dientes o dar manotazos intentando recuperar el control de la situación."
+  },
+  {
+    "nombre": "Sarcástico",
+    "familia": "Enojo",
+    "categoria_afectiva": "Disposición / actitud afectiva",
+    "que_es": "(Enojo + superioridad) al querer atacar o burlarte de alguien de forma indirecta porque te sientes molesto pero no quieres pelear abiertamente.",
+    "pensamiento": "\"Esta persona está diciendo tonterías así que voy a dejarla en ridículo usando el doble sentido para que entienda mi molestia.\"",
+    "fisiologia": "Ligera tensión en un lado de la boca como una media sonrisa forzada y un poco de rigidez en la mandíbula.",
+    "conducta": "Poner los ojos en blanco mientras contestas con un tono de voz burlón o usar palabras que suenan amables pero llevan una intención hiriente."
+  },
+  {
+    "nombre": "Inadecuado",
+    "familia": "Miedo",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Tristeza + miedo) al compararte con los demás y sentir que no cumples con los requisitos o que no encajas en ese lugar.",
+    "pensamiento": "\"Todos aquí son mejores o más listos que yo y en cualquier momento se van a dar cuenta de que no pertenezco a este grupo.\"",
+    "fisiologia": "Sensación de pequeñez física con un ligero temblor en las manos y opresión en el pecho que te dificulta respirar hondo.",
+    "conducta": "Quedarte callado en una esquina evitando participar en la conversación o arreglarte la ropa a cada rato por nerviosismo."
+  },
+  {
+    "nombre": "Curioso",
+    "familia": "Sorpresa",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Alegría + sorpresa leve) al encontrar algo nuevo que llama mucho tu atención y te motiva a investigar para aprender más.",
+    "pensamiento": "\"Esto está muy interesante y quiero descubrir cómo funciona o qué más puedo aprender sobre este tema tan llamativo.\"",
+    "fisiologia": "Un cosquilleo agradable en el estómago con la mente muy despejada y energía ligera que te invita a moverte.",
+    "conducta": "Hacer muchas preguntas acercándote físicamente al objeto o persona e inclinar la cabeza mientras escuchas con mucha atención."
+  },
+  {
+    "nombre": "Liberado",
+    "familia": "Alegría",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Alegría + tranquilidad) al soltar por fin una carga emocional o un problema que te estaba pesando desde hace mucho tiempo.",
+    "pensamiento": "\"Por fin terminó esta pesadilla y ahora puedo seguir adelante con mi vida sin tener que cargar con esta preocupación nunca más.\"",
+    "fisiologia": "Un respiro muy profundo y satisfactorio sintiendo que los hombros bajan de golpe y el pecho se siente completamente ligero y abierto.",
+    "conducta": "Sonreír ampliamente soltando un suspiro de alivio estirando los brazos hacia arriba o caminar con mucha más soltura y energía."
+  },
+  {
+    "nombre": "Respetado",
+    "familia": "Alegría",
+    "categoria_afectiva": "Percepción interpersonal",
+    "que_es": "Interpretación social que activa alegría: (Alegría + orgullo) al confirmar que las personas a tu alrededor valoran quién eres y toman en cuenta tus opiniones seriamente.",
+    "pensamiento": "\"Mis ideas son importantes para ellos y me tratan con la dignidad que merezco reconociendo mi valor como persona.\"",
+    "fisiologia": "Postura erguida de forma natural con un calor reconfortante en el centro del pecho y una respiración calmada pero constante.",
+    "conducta": "Hablar con un tono de voz seguro y firme manteniendo el contacto visual sin problemas y participando activamente en la dinámica."
+  },
+  {
+    "nombre": "Ignorado",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Percepción interpersonal",
+    "que_es": "Interpretación social que activa tristeza: (Tristeza + rechazo) al sentir que tus necesidades o tu simple presencia no son tomadas en cuenta por las personas que te importan.",
+    "pensamiento": "\"No les importa en lo absoluto lo que yo diga o sienta y parece que soy completamente invisible para todos los que están aquí.\"",
+    "fisiologia": "Vacío doloroso en el pecho con pesadez en todo el cuerpo y un nudo en la garganta que te da ganas de llorar.",
+    "conducta": "Dejar de hablar a mitad de una frase aislarte físicamente del grupo o mirar hacia abajo esperando que alguien note tu silencio."
+  },
+  {
+    "nombre": "Desconfiado",
+    "familia": "Enojo",
+    "categoria_afectiva": "Disposición / actitud afectiva",
+    "que_es": "(Miedo leve + enojo sutil) al intuir que alguien no está diciendo la verdad o que hay intenciones ocultas que pueden perjudicarte.",
+    "pensamiento": "\"Aquí hay algo raro que no encaja y tengo que mantenerme alerta porque esta persona seguramente está intentando engañarme.\"",
+    "fisiologia": "Tensión en el entrecejo con los músculos del cuello rígidos y un estado de alerta constante que no te deja relajarte ni un segundo.",
+    "conducta": "Entrecerrar los ojos mientras miras a la persona cruzando los brazos a la defensiva y haciendo preguntas muy directas para ponerla a prueba."
+  },
+  {
+    "nombre": "Desilusionado",
+    "familia": "Sorpresa",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Tristeza + sorpresa) al darte cuenta de que algo que esperabas con mucha emoción resultó ser falso o muy inferior a tus expectativas.",
+    "pensamiento": "\"Tanto que me ilusioné con esto para que al final resultara una pérdida de tiempo y no cumpliera con nada de lo que prometía.\"",
+    "fisiologia": "Un bajón de energía repentino sintiendo que el cuerpo se desinfla como un globo y una pesadez profunda en la zona del corazón.",
+    "conducta": "Negar con la cabeza soltando un suspiro de frustración tirar a la basura tus planes anteriores y alejarte de la situación con apatía."
+  },
+  {
+    "nombre": "Impotente",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Tristeza + enojo frustrado) al sentir que no tienes ninguna capacidad para cambiar una situación que te está afectando.",
+    "pensamiento": "\"Por más que quiera hacer algo mis manos están atadas y no tengo el poder para solucionar este problema.\"",
+    "fisiologia": "Falta de fuerza en los brazos con un nudo en la garganta y una sensación de pesadez que te tira hacia abajo.",
+    "conducta": "Dejar caer los brazos a los lados rendirte soltando un suspiro profundo o pedir que alguien más tome el control."
+  },
+  {
+    "nombre": "Vacío",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Estado de ánimo",
+    "que_es": "(Tristeza profunda + apatía) al sentir que te falta algo esencial en tu interior perdiendo el sentido de las cosas que antes disfrutabas.",
+    "pensamiento": "\"Siento que me falta una pieza importante y nada de lo que hago logra llenar este hueco que tengo adentro.\"",
+    "fisiologia": "Sensación literal de un hueco frío en el centro del pecho o el estómago acompañado de mucha debilidad física.",
+    "conducta": "Aislarte completamente mirando a la nada sin expresión en la cara o comer en exceso buscando llenar esa sensación."
+  },
+  {
+    "nombre": "Indeciso",
+    "familia": "Miedo",
+    "categoria_afectiva": "Disposición / actitud afectiva",
+    "que_es": "(Miedo leve + confusión) al tener que tomar una decisión pero sentir inseguridad sobre cuál es el camino correcto por miedo a equivocarte.",
+    "pensamiento": "\"No sé qué hacer porque si elijo una opción me pierdo la otra y me aterra cometer un error irreparable.\"",
+    "fisiologia": "Tensión en el cuello y los hombros con un ligero dolor de cabeza o estómago revuelto por la pura ansiedad.",
+    "conducta": "Dar vueltas en círculos pedir la opinión de muchas personas sin hacerles caso o dejar que el tiempo decida por ti."
+  },
+  {
+    "nombre": "Escéptico",
+    "familia": "Asco",
+    "categoria_afectiva": "Disposición / actitud afectiva",
+    "que_es": "(Disgusto + curiosidad defensiva) al dudar de la veracidad de algo o de las buenas intenciones de alguien porque ya te han fallado antes.",
+    "pensamiento": "\"Esto suena demasiado bueno para ser verdad así que no me voy a creer este cuento hasta que me lo demuestren.\"",
+    "fisiologia": "Cejas levantadas con tensión en la mandíbula y una postura corporal ligeramente inclinada hacia atrás marcando distancia.",
+    "conducta": "Cruzar los brazos haciendo preguntas muy retadoras exigir pruebas físicas o mirar con desconfianza de arriba a abajo."
+  },
+  {
+    "nombre": "Provocado",
+    "familia": "Enojo",
+    "categoria_afectiva": "Percepción interpersonal",
+    "que_es": "Interpretación social que activa enojo: (Enojo + alerta) al sentir que alguien está cruzando tus límites a propósito buscando que pierdas el control o te desesperes.",
+    "pensamiento": "\"Esta persona me está buscando pleito intencionalmente y sabe exactamente qué botones presionar para hacerme enojar.\"",
+    "fisiologia": "Calor que sube rápido por el cuello con el corazón acelerado y la respiración volviéndose mucho más ruidosa.",
+    "conducta": "Apretar fuertemente los puños dar un paso hacia adelante como advertencia o morderte los labios para no explotar."
+  },
+  {
+    "nombre": "Apenado",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Sorpresa + tristeza social) al cometer un error inocente frente a los demás que te hace sentir expuesto aunque no sea algo grave.",
+    "pensamiento": "\"Qué torpe soy por haber hecho esto frente a todos y ahora seguramente se están riendo de mi equivocación.\"",
+    "fisiologia": "Calor repentino en las mejillas y orejas acompañado de un ligero encogimiento de los hombros y sudor en las manos.",
+    "conducta": "Sonreír de forma nerviosa taparte la cara con las manos mirar al suelo o pedir disculpas rápidamente y en voz baja."
+  },
+  {
+    "nombre": "Espantado",
+    "familia": "Miedo",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Miedo agudo + sorpresa) al enfrentarte a un susto repentino que te toma completamente desprevenido rompiendo tu tranquilidad.",
+    "pensamiento": "\"Qué susto me acabo de llevar y sentí que el corazón se me iba a salir del pecho por un segundo.\"",
+    "fisiologia": "Salto involuntario del cuerpo con los ojos muy abiertos un grito ahogado y la respiración cortada de golpe.",
+    "conducta": "Llevarte las manos al pecho rápidamente dar un paso hacia atrás o reírte de forma nerviosa después del sobresalto."
+  },
+  {
+    "nombre": "Estupefacto",
+    "familia": "Sorpresa",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Sorpresa extrema + interés) al ver o escuchar algo tan impactante que tu cerebro necesita unos segundos extra para procesarlo.",
+    "pensamiento": "\"No puedo creer lo que estoy viendo y mi mente se quedó completamente en blanco tratando de entenderlo.\"",
+    "fisiologia": "Relajación total de los músculos faciales con la boca ligeramente abierta y la mirada fija en un solo punto.",
+    "conducta": "Quedarte quieto en la misma postura sin parpadear dejar de escuchar lo que pasa a tu alrededor o frotarte los ojos."
+  },
+  {
+    "nombre": "Eufórico",
+    "familia": "Alegría",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Alegría desbordante + energía máxima) al recibir una noticia tan buena que sientes que no cabes en tu propio cuerpo de la felicidad.",
+    "pensamiento": "\"Este es el mejor día de mi vida y siento que puedo lograr absolutamente cualquier cosa que me proponga.\"",
+    "fisiologia": "Sensación de ligereza extrema como si pudieras flotar con un calor muy agradable en el pecho y el corazón latiendo rápido.",
+    "conducta": "Saltar de emoción abrazar a la persona que tengas más cerca gritar de alegría o hablar muy rápido y sin pausas."
+  },
+  {
+    "nombre": "Realizado",
+    "familia": "Alegría",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Alegría + paz profunda) al ver que todo tu esfuerzo finalmente ha dado los frutos que esperabas alcanzando una meta muy importante.",
+    "pensamiento": "\"Todo el trabajo duro valió la pena y me siento completamente satisfecho con la persona en la que me he convertido.\"",
+    "fisiologia": "Sensación de plenitud total en el pecho con los músculos del cuerpo completamente relajados y una respiración profunda.",
+    "conducta": "Sonreír de forma muy tranquila mirar con orgullo lo que has logrado agradecer a quienes te ayudaron o llorar de felicidad."
+  },
+  {
+    "nombre": "Odio",
+    "familia": "Enojo",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Enojo + aversión profunda) al sentir un rechazo absoluto hacia una persona o situación que consideras intolerable.",
+    "pensamiento": "\"Esta persona o situación me resulta completamente insoportable y quiero que desaparezca de mi vista para siempre.\"",
+    "fisiologia": "Tensión profunda en todo el cuerpo con un malestar visceral en el estómago y una rigidez severa en el cuello.",
+    "conducta": "Mirar con desprecio hacer comentarios crueles o rechazar tajantemente cualquier intento de acercamiento."
+  },
+  {
+    "nombre": "Desbordado",
+    "familia": "Enojo",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Enojo extremo + pérdida de control) al sentir que la frustración ha superado tus límites racionales y ya no puedes contenerte.",
+    "pensamiento": "\"Ya no aguanto absolutamente nada más y voy a destruir todo a mi paso sin importar las consecuencias.\"",
+    "fisiologia": "Calor hirviente en la cabeza con un temblor incontrolable en las manos y la respiración completamente desfasada.",
+    "conducta": "Gritar sin sentido golpear paredes o tirar cosas buscando liberar la presión interna de forma explosiva."
+  },
+  {
+    "nombre": "Audaz",
+    "familia": "Alegría",
+    "categoria_afectiva": "Disposición / actitud afectiva",
+    "que_es": "(Alegría + seguridad desafiante) al tener tanta confianza en ti mismo que decides retar a tu entorno para demostrar tu valor.",
+    "pensamiento": "\"Sé que soy excelente en esto y voy a demostrarlo retando a los demás para que vean de lo que soy capaz.\"",
+    "fisiologia": "Postura altiva con el pecho hacia afuera sintiendo una energía muy dinámica y una sonrisa pícara en el rostro.",
+    "conducta": "Actuar con mucho atrevimiento lanzar retos verbales mantener la mirada fija o invadir ligeramente el espacio del otro."
+  },
+  {
+    "nombre": "Esperanzado",
+    "familia": "Alegría",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Alegría + anticipación positiva) al confiar en que las cosas van a mejorar a pesar de que el presente sea complicado.",
+    "pensamiento": "\"Aunque ahora todo sea difícil sé que las cosas van a salir bien y tengo fe en que el futuro será mucho mejor.\"",
+    "fisiologia": "Ligereza en los hombros con el pecho abierto y una sensación de calidez reconfortante que te permite respirar hondo.",
+    "conducta": "Hablar de planes futuros con una sonrisa animar a los demás o empezar a organizar tus siguientes pasos."
+  },
+  {
+    "nombre": "Receptivo",
+    "familia": "Alegría",
+    "categoria_afectiva": "Disposición / actitud afectiva",
+    "que_es": "(Tranquilidad + apertura) al sentirte en un ambiente seguro donde puedes escuchar y aceptar nuevas ideas sin poner barreras.",
+    "pensamiento": "\"Estoy totalmente dispuesto a escuchar y aprender de los demás sin juzgarlos antes de tiempo.\"",
+    "fisiologia": "Músculos del cuerpo completamente relajados con una postura abierta sin cruzar los brazos y una mirada muy atenta.",
+    "conducta": "Asentir con la cabeza escuchar con atención plena sin interrumpir o sonreír suavemente mientras el otro habla."
+  },
+  {
+    "nombre": "Desaprobado",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Percepción interpersonal",
+    "que_es": "Interpretación social que activa tristeza: (Tristeza + disgusto social) al percibir que las personas a tu alrededor rechazan o critican negativamente lo que acabas de hacer.",
+    "pensamiento": "\"A nadie le gustó lo que hice y siento que todo mi esfuerzo fue rechazado por completo dejándome en mal lugar.\"",
+    "fisiologia": "Pesadez repentina en los hombros con un nudo en la garganta y una sensación de frío en la boca del estómago.",
+    "conducta": "Bajar la cabeza rápidamente evitar el contacto visual quedarte callado o encogerte en tu asiento."
+  },
+  {
+    "nombre": "Asqueado",
+    "familia": "Asco",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Asco extremo + rechazo) al encontrarte con algo que consideras tan asqueroso o inmoral que te resulta imposible de tolerar.",
+    "pensamiento": "\"Esto es lo más asqueroso que he visto y no puedo soportar tenerlo cerca de mí ni un segundo más.\"",
+    "fisiologia": "Revulsión estomacal muy fuerte con tensión en la garganta y un escalofrío desagradable que recorre tu espalda.",
+    "conducta": "Hacer muecas de asco muy marcadas taparte la nariz y la boca o alejarte rápidamente empujando las cosas."
+  },
+  {
+    "nombre": "Indiferente",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Estado de ánimo",
+    "que_es": "(Apatía + desconexión) al sentir que la situación no tiene ninguna importancia para ti y decides no invertir nada de energía en ella.",
+    "pensamiento": "\"Realmente no me importa en lo absoluto lo que pase porque nada de esto me afecta ni me interesa.\"",
+    "fisiologia": "Falta de energía generalizada con el rostro completamente inexpresivo y los músculos del cuerpo muy flojos.",
+    "conducta": "Encogerte de hombros voltear a ver hacia otro lado contestar con un simple no sé o seguir en lo tuyo."
+  },
+  {
+    "nombre": "Asustado",
+    "familia": "Miedo",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Miedo repentino + alerta) al percibir una amenaza rápida que te pone a la defensiva preparándote para un posible peligro.",
+    "pensamiento": "\"Algo malo puede pasar en cualquier segundo y tengo que estar preparado para escapar si las cosas se complican.\"",
+    "fisiologia": "Corazón latiendo rápido con la respiración corta y una tensión en las piernas que te prepara para correr.",
+    "conducta": "Mirar a todos lados con los ojos muy abiertos retroceder un paso o aferrarte a tus pertenencias."
+  },
+  {
+    "nombre": "Consternado",
+    "familia": "Sorpresa",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Sorpresa + tristeza profunda) al recibir una mala noticia inesperada que te genera dolor y te cuesta trabajo procesar.",
+    "pensamiento": "\"No puedo creer que esta tragedia haya pasado y me duele muchísimo tener que aceptar esta triste realidad.\"",
+    "fisiologia": "Fuerte presión en el centro del pecho con los ojos húmedos y una sensación de debilidad en las rodillas.",
+    "conducta": "Llevarte la mano a la boca negar con la cabeza lentamente soltar un suspiro tembloroso o quedarte en silencio."
+  },
+  {
+    "nombre": "Enfadado",
+    "familia": "Enojo",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Enojo + molestia) al percibir que algo no salió como esperabas y te causa una gran incomodidad.",
+    "pensamiento": "\"Esto me molesta muchísimo y no tengo por qué estar aguantando esta situación tan desagradable.\"",
+    "fisiologia": "Tensión general en los músculos de los brazos y la cara con un ligero aumento en la temperatura corporal.",
+    "conducta": "Fruncir el ceño cruzar los brazos apretar los labios o contestar de forma muy cortante."
+  },
+  {
+    "nombre": "Retraído",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Disposición / actitud afectiva",
+    "que_es": "(Tristeza + enojo encapsulado) al decidir encerrarte en ti mismo porque sientes que expresarte solo empeorará las cosas.",
+    "pensamiento": "\"Mejor me guardo todo esto para mí porque de todos modos nadie me va a entender ni a ayudar.\"",
+    "fisiologia": "Sensación de pesadez en los hombros con un nudo en la garganta y una desconexión física con el entorno.",
+    "conducta": "Alejarte físicamente del grupo evitar el contacto visual y negarte a dar tu opinión aunque te pregunten."
+  },
+  {
+    "nombre": "Vulnerado",
+    "familia": "Enojo",
+    "categoria_afectiva": "Percepción interpersonal",
+    "que_es": "Interpretación social que activa enojo: (Enojo + tristeza profunda) al sentir que alguien ha cruzado tus límites más personales y te ha faltado al respeto gravemente.",
+    "pensamiento": "\"Pasaron por encima de mis derechos y lastimaron mi dignidad de una forma muy cruel e injusta.\"",
+    "fisiologia": "Opresión dolorosa en el pecho con temblor en las manos y una mezcla de calor por el coraje y frío por el dolor.",
+    "conducta": "Exigir justicia con la voz entrecortada buscar apoyo en personas de confianza o llorar de impotencia."
+  },
+  {
+    "nombre": "Intransigente",
+    "familia": "Asco",
+    "categoria_afectiva": "Disposición / actitud afectiva",
+    "que_es": "(Disgusto + superioridad) al juzgar severamente las acciones de otra persona porque no cumplen con tus reglas morales.",
+    "pensamiento": "\"Lo que está haciendo esta persona está pésimo y yo jamás me rebajaría a actuar de esa manera.\"",
+    "fisiologia": "Tensión en el rostro con la barbilla ligeramente levantada y una sensación de firmeza en el estómago.",
+    "conducta": "Hacer comentarios críticos mirar a la persona de arriba a abajo o dar lecciones de moral sin que te las pidan."
+  },
+  {
+    "nombre": "Hastiado",
+    "familia": "Asco",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Asco + enojo constante) al tener que tolerar una situación o persona que te genera un rechazo profundo y persistente.",
+    "pensamiento": "\"No soporto estar un minuto más cerca de esto y me causa un profundo desagrado tener que aguantarlo.\"",
+    "fisiologia": "Revuelto en el estómago con tensión en el cuello y una sensación de incomodidad que no te deja estar en paz.",
+    "conducta": "Hacer gestos de desagrado constantes quejarte amargamente de la situación o alejarte del lugar de inmediato."
+  },
+  {
+    "nombre": "Interesado",
+    "familia": "Sorpresa",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Sorpresa + curiosidad sostenida) al encontrar un tema o persona que capta toda tu atención y quieres seguir explorando.",
+    "pensamiento": "\"Esto me parece fascinante y quiero dedicarle mi tiempo para entender cada detalle de lo que estoy viendo.\"",
+    "fisiologia": "Sensación de ligereza mental con la mirada muy enfocada y un estado de alerta completamente relajado.",
+    "conducta": "Acercarte físicamente para escuchar mejor hacer preguntas muy específicas o tomar notas mentales."
+  },
+  {
+    "nombre": "Impresionado",
+    "familia": "Sorpresa",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Sorpresa + admiración) al presenciar una habilidad o situación que supera con creces lo que creías posible.",
+    "pensamiento": "\"Jamás imaginé que alguien pudiera hacer algo tan espectacular y me deja completamente sin palabras.\"",
+    "fisiologia": "Ojos muy abiertos con una sonrisa involuntaria y una ligera aceleración del ritmo cardíaco por la emoción.",
+    "conducta": "Aplaudir con entusiasmo felicitar a la persona expresar tu admiración en voz alta o quedarte mirando fijamente."
+  },
+  {
+    "nombre": "Entretenido",
+    "familia": "Alegría",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Alegría + interés relajado) al disfrutar de una actividad que mantiene tu mente ocupada de una forma muy agradable.",
+    "pensamiento": "\"La estoy pasando muy bien aquí y me gusta esta actividad porque me hace olvidar mis problemas.\"",
+    "fisiologia": "Relajación total en los hombros y el rostro con una respiración pausada y una ligera sonrisa constante.",
+    "conducta": "Participar en la actividad con gusto perder la noción del tiempo o invitar a otros a unirse a la diversión."
+  },
+  {
+    "nombre": "Efusivo",
+    "familia": "Alegría",
+    "categoria_afectiva": "Estado de ánimo",
+    "que_es": "(Alegría + energía desbordante) al sentir una emoción positiva tan grande que necesitas expresarla de forma física y ruidosa.",
+    "pensamiento": "\"Estoy tan feliz por esto que necesito que todo el mundo se entere y comparta esta emoción conmigo.\"",
+    "fisiologia": "Calor muy agradable en todo el cuerpo con una necesidad incontrolable de moverte y el corazón latiendo rápido.",
+    "conducta": "Abrazar muy fuerte a los demás hablar en un tono de voz muy alto reír a carcajadas o saltar de emoción."
+  },
+  {
+    "nombre": "Jubiloso",
+    "familia": "Alegría",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Alegría inmensa + triunfo) al celebrar una gran victoria o el final exitoso de un proceso que costó mucho trabajo.",
+    "pensamiento": "\"Lo logramos después de tanto esfuerzo y este es un momento perfecto que merece ser celebrado a lo grande.\"",
+    "fisiologia": "Sensación de que el pecho se expande al máximo con una energía vibrante que recorre todos los músculos.",
+    "conducta": "Levantar los brazos en señal de victoria cantar celebrar en grupo o soltar lágrimas de pura felicidad."
+  },
+  {
+    "nombre": "Inquieto",
+    "familia": "Miedo",
+    "categoria_afectiva": "Estado de ánimo",
+    "que_es": "(Ansiedad leve + exceso de energía) al no poder relajar el cuerpo ni la mente porque estás esperando que algo suceda.",
+    "pensamiento": "\"No puedo estar tranquilo necesito que las cosas pasen ya porque esta espera me está volviendo loco.\"",
+    "fisiologia": "Temblor constante en las piernas o manos con el estómago ligeramente revuelto y la respiración superficial.",
+    "conducta": "Caminar de un lado a otro jugar con algún objeto en las manos morderte las uñas o mirar el reloj sin parar."
+  },
+  {
+    "nombre": "Enérgico",
+    "familia": "Alegría",
+    "categoria_afectiva": "Estado de ánimo",
+    "que_es": "(Alegría + motivación física) al sentir que tienes las baterías completamente cargadas y estás listo para la acción.",
+    "pensamiento": "\"Tengo muchísima fuerza hoy y quiero aprovechar este momento para hacer todo lo que tengo pendiente.\"",
+    "fisiologia": "Músculos listos para actuar con una postura muy erguida y una sensación de claridad mental absoluta.",
+    "conducta": "Empezar tareas rápidamente caminar con pasos muy firmes hablar con rapidez o hacer ejercicio."
+  },
+  {
+    "nombre": "Íntimo",
+    "familia": "Alegría",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Alegría + confianza profunda) al compartir un momento de vulnerabilidad y conexión total con otra persona en un espacio seguro.",
+    "pensamiento": "\"Me siento completamente a salvo con esta persona y puedo mostrarle quién soy sin miedo a que me juzgue.\"",
+    "fisiologia": "Calor reconfortante en el pecho con una relajación absoluta de todas las defensas corporales y respiración lenta.",
+    "conducta": "Hablar en voz muy suave mantener contacto visual profundo abrazar con ternura o compartir secretos."
+  },
+  {
+    "nombre": "Sensible",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Tristeza leve + empatía) al estar muy receptivo a las emociones de tu entorno y conmoverte fácilmente por lo que pasa.",
+    "pensamiento": "\"Me afecta mucho ver lo que está pasando y puedo sentir el dolor o la alegría de los demás como si fuera mío.\"",
+    "fisiologia": "Nudo suave en la garganta con los ojos cristalinos y una sensación de tener el corazón muy expuesto.",
+    "conducta": "Llorar con facilidad ante una película o historia ofrecer ayuda consolar a alguien o abrazarte a ti mismo."
+  },
+  {
+    "nombre": "Aceptado",
+    "familia": "Alegría",
+    "categoria_afectiva": "Percepción interpersonal",
+    "que_es": "Interpretación social que activa alegría: (Alegría + seguridad social) al comprobar que encajas perfectamente en un grupo y te quieren tal como eres.",
+    "pensamiento": "\"Pertenezco a este lugar y las personas de aquí me valoran por mi forma de ser sin que tenga que fingir.\"",
+    "fisiologia": "Sensación de tranquilidad profunda en el estómago con una postura muy suelta y sin necesidad de estar alerta.",
+    "conducta": "Participar libremente en las bromas del grupo dar tu opinión sin miedo o sonreír relajadamente con todos."
+  },
+  {
+    "nombre": "Importante",
+    "familia": "Alegría",
+    "categoria_afectiva": "Percepción interpersonal",
+    "que_es": "Interpretación social que activa alegría: (Orgullo + alegría) al recibir reconocimiento o al notar que tu presencia hace una gran diferencia para los demás.",
+    "pensamiento": "\"Lo que yo aporto tiene mucho valor y las personas me toman en cuenta para las decisiones fundamentales.\"",
+    "fisiologia": "Pecho inflado con mucho orgullo una postura muy derecha y una sensación de firmeza al pisar el suelo.",
+    "conducta": "Tomar el liderazgo en una tarea hablar con mucha seguridad o ayudar a otros con plena confianza."
+  },
+  {
+    "nombre": "Perturbado",
+    "familia": "Asco",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Miedo + asco mental) al presenciar algo tan retorcido o fuera de lugar que altera tu paz mental y te deja intranquilo.",
+    "pensamiento": "\"Esto que acabo de ver está completamente mal y me deja una sensación muy oscura en la mente que no me puedo quitar.\"",
+    "fisiologia": "Escalofrío fuerte en la espalda con el estómago revuelto y una necesidad de alejarte físicamente de ahí.",
+    "conducta": "Cerrar los ojos para intentar borrar la imagen sacudir la cabeza rápidamente o negarte a hablar del tema."
+  },
+  {
+    "nombre": "Ridiculizado",
+    "familia": "Miedo",
+    "categoria_afectiva": "Percepción interpersonal",
+    "que_es": "Interpretación social que activa miedo: (Tristeza + vergüenza extrema) al ser el centro de burlas malintencionadas que destruyen tu seguridad frente a un grupo.",
+    "pensamiento": "\"Se están riendo de mí y me están haciendo sentir como un tonto que no vale absolutamente nada.\"",
+    "fisiologia": "Calor quemante en la cara y las orejas con un hueco doloroso en el estómago y ganas de desaparecer.",
+    "conducta": "Agachar la cabeza inmediatamente salir corriendo del lugar empezar a llorar o quedarte completamente mudo."
+  },
+  {
+    "nombre": "Indignado",
+    "familia": "Enojo",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Enojo + sentido de injusticia) al ver que se comete un abuso de poder o una falta ética grave contra ti o contra otros.",
+    "pensamiento": "\"Es increíble que permitan que esto pase y es mi deber alzar la voz para detener esta terrible injusticia.\"",
+    "fisiologia": "Tensión fuerte en la mandíbula con un aumento rápido del calor corporal y la mirada fija y muy dura.",
+    "conducta": "Alzar la voz para defender tu postura señalar con el dedo exigir una explicación clara o defender a un tercero."
+  },
+  {
+    "nombre": "Irrespetado",
+    "familia": "Enojo",
+    "categoria_afectiva": "Percepción interpersonal",
+    "que_es": "Interpretación social que activa enojo: (Enojo + tristeza por desvalorización) al notar que alguien te trata con desprecio ignorando tus límites o tu autoridad.",
+    "pensamiento": "\"Me trataron como si yo no valiera nada y no tomaron en cuenta mis derechos ni mis límites personales.\"",
+    "fisiologia": "Dolor sordo en el pecho mezclado con tensión en los brazos y una respiración que se vuelve muy pesada.",
+    "conducta": "Reclamar inmediatamente la falta de respeto exigir una disculpa marcar un límite muy firme o retirarte ofendido."
+  },
+  {
+    "nombre": "Horrorizado",
+    "familia": "Miedo",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Miedo + disgusto) al percibir que una situación es tan mala y catastrófica que no puedes encontrarle ningún lado positivo.",
+    "pensamiento": "\"Esto que está pasando es una verdadera pesadilla y siento que las consecuencias van a ser destructivas para todos.\"",
+    "fisiologia": "Sensación de vacío en el estómago con temblor interno y una tensión que te paraliza los músculos de la espalda.",
+    "conducta": "Taparte la cara con las manos negar con la cabeza repetidamente o buscar alejarte rápido de la situación."
+  },
+  {
+    "nombre": "Desafiante",
+    "familia": "Enojo",
+    "categoria_afectiva": "Disposición / actitud afectiva",
+    "que_es": "(Enojo + disgusto) al sentir que una figura de autoridad te está imponiendo reglas injustas y decides desafiarlas.",
+    "pensamiento": "\"No voy a obedecer estas reglas porque son absurdas y tengo todo el derecho de hacer las cosas a mi manera.\"",
+    "fisiologia": "Aumento de energía en el pecho con una postura muy erguida y la barbilla levantada en señal de desafío.",
+    "conducta": "Romper las reglas a propósito contestar de forma desafiante cruzar los brazos o incitar a otros a que protesten."
+  },
+  {
+    "nombre": "Disgustado",
+    "familia": "Asco",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Asco intenso + aversión) al tener contacto con algo que consideras tan desagradable que tu cuerpo lo rechaza instintivamente.",
+    "pensamiento": "\"Qué asco me da esto no quiero que me toque ni tenerlo cerca porque me resulta completamente asqueroso.\"",
+    "fisiologia": "Revulsión inmediata en el estómago con tensión en la garganta y un escalofrío que te hace encoger los hombros.",
+    "conducta": "Hacer muecas muy marcadas de asco escupir alejarte rápidamente o lavarte las manos con mucha desesperación."
+  },
+  {
+    "nombre": "Despreciativo",
+    "familia": "Asco",
+    "categoria_afectiva": "Disposición / actitud afectiva",
+    "que_es": "(Asco + enojo moral) al juzgar las acciones de otra persona como profundamente inmorales o malvadas.",
+    "pensamiento": "\"Esa persona es una basura por haber hecho algo tan cruel y no merece el respeto ni el perdón de nadie.\"",
+    "fisiologia": "Tensión fuerte en la mandíbula con una sensación de calor en el rostro y un nudo de coraje en el estómago.",
+    "conducta": "Hablar mal de esa persona con coraje lanzar miradas de odio o exigir que reciba un castigo ejemplar."
+  },
+  {
+    "nombre": "Reacio",
+    "familia": "Asco",
+    "categoria_afectiva": "Disposición / actitud afectiva",
+    "que_es": "(Disgusto + rechazo preventivo) al querer evitar a toda costa una situación o persona porque te causa incomodidad constante.",
+    "pensamiento": "\"Prefiero no tener nada que ver con esto porque cada vez que me acerco termino pasándola muy mal y me desagrada.\"",
+    "fisiologia": "Sensación de pesadez o molestia muscular leve con un rechazo físico que te hace girar el cuerpo en dirección contraria.",
+    "conducta": "Evitar el contacto visual dar respuestas muy cortas para terminar rápido o buscar excusas para no asistir."
+  },
+  {
+    "nombre": "Atormentado",
+    "familia": "Miedo",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Ansiedad severa + tristeza) al no poder dejar de pensar en un problema o recuerdo doloroso que no te deja vivir en paz.",
+    "pensamiento": "\"Estos pensamientos no me dejan en paz y siento que me estoy volviendo loco dándole vueltas al mismo problema.\"",
+    "fisiologia": "Dolor de cabeza constante con opresión en el pecho y una fatiga mental que no se quita ni siquiera cuando duermes.",
+    "conducta": "Llorar de desesperación jalarte el cabello aislarte para pensar o pedir ayuda porque ya no soportas el dolor."
+  },
+  {
+    "nombre": "Anhelante",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Tristeza leve + deseo profundo) al desear con todas tus fuerzas algo o a alguien que no puedes tener en este momento.",
+    "pensamiento": "\"Deseo con toda mi alma que esto pase o que esta persona esté aquí porque siento que lo necesito para estar completo.\"",
+    "fisiologia": "Suspiros muy profundos con una mirada perdida y un hueco cálido pero melancólico en el centro del pecho.",
+    "conducta": "Mirar fotos constantemente hablar del mismo tema sin parar imaginar escenarios ideales o esperar mirando por la ventana."
+  },
+  {
+    "nombre": "Discriminado",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Percepción interpersonal",
+    "que_es": "Interpretación social que activa tristeza: (Tristeza + enojo por exclusión) al darte cuenta de que te están dejando fuera o tratando diferente solo por ser quien eres.",
+    "pensamiento": "\"Me están haciendo a un lado injustamente y no me dan las mismas oportunidades que a los demás por puros prejuicios.\"",
+    "fisiologia": "Nudo doloroso en la garganta con tensión en los puños y una sensación de impotencia que te hace sentir más pequeño.",
+    "conducta": "Reclamar por tus derechos llorar a solas por la injusticia buscar apoyo en personas que te entiendan o alejarte del grupo."
+  },
+  {
+    "nombre": "Apartado",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Percepción interpersonal",
+    "que_es": "Interpretación social que activa tristeza: (Tristeza + aislamiento) al sentir que no logras conectar con el grupo y te vas quedando solo en la orilla de las interacciones.",
+    "pensamiento": "\"Nadie me integra en la plática y parece que hay una barrera invisible entre ellos y yo que no puedo cruzar.\"",
+    "fisiologia": "Frío en el estómago con los hombros caídos y una sensación de que tu cuerpo pesa más de lo normal.",
+    "conducta": "Sentarte lejos de los demás fingir que estás ocupado en el celular para no verte solo o retirarte de la reunión temprano."
+  },
+  {
+    "nombre": "Inferior",
+    "familia": "Tristeza",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Miedo social + tristeza) al compararte con los demás y sentir que tus habilidades o tu valor personal están muy por debajo de ellos.",
+    "pensamiento": "\"Todos aquí son mucho más inteligentes y exitosos que yo así que seguro se van a dar cuenta de que soy un fraude.\"",
+    "fisiologia": "Temblor en la voz con sudoración en las manos y la necesidad física de hacerte más pequeño para pasar desapercibido.",
+    "conducta": "Hablar con un volumen muy bajo pedir disculpas por todo no opinar para no equivocarte o darle siempre la razón al otro."
+  },
+  {
+    "nombre": "Rabioso",
+    "familia": "Enojo",
+    "categoria_afectiva": "Emoción compleja / secundaria",
+    "que_es": "(Enojo llevado a la furia ciega) al sentir que has llegado a tu límite absoluto de tolerancia y pierdes por completo el control.",
+    "pensamiento": "\"Esto me vuelve loco de coraje, es imperdonable y voy a destruir lo que tenga enfrente porque ya no puedo contenerme.\"",
+    "fisiologia": "Calor extremo en la cabeza, los músculos se sienten a punto de estallar y una tensión tan fuerte que te hace temblar incontrolablemente.",
+    "conducta": "Gritar con todas tus fuerzas, golpear objetos, moverte de forma muy violenta o decir cosas muy hirientes sin pensar en las consecuencias."
+  },
+  {
+    "nombre": "Transgredido",
+    "familia": "Enojo",
+    "categoria_afectiva": "Percepción interpersonal",
+    "que_es": "Interpretación social que activa enojo: (Tristeza profunda + enojo extremo) al sentir que alguien cruzó tus límites más sagrados y te arrebató tu seguridad de forma violenta.",
+    "pensamiento": "\"Me quitaron mi tranquilidad, pasaron por encima de mi dignidad de la manera más cruel posible y me siento completamente expuesto.\"",
+    "fisiologia": "Sensación de estar \"roto\" por dentro, frío intenso en todo el cuerpo, temblores y un dolor muy agudo en el centro del pecho.",
+    "conducta": "Llorar abrazándote a ti mismo, buscar esconderte de inmediato, aislarte o rechazar agresivamente cualquier tipo de contacto físico."
+  },
+  {
+    "nombre": "Desamparado",
+    "familia": "Miedo",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Tristeza + miedo a la carencia) al percibir que no tienes los recursos afectivos, materiales o mentales para salir adelante en una situación.",
+    "pensamiento": "\"No tengo lo necesario para sobrevivir o enfrentar esto, me falta de todo y me siento completamente desamparado frente a la vida.\"",
+    "fisiologia": "Sensación de vacío generalizado, como si no tuvieras energía vital, pesadez extrema en los hombros y dificultad para respirar profundo.",
+    "conducta": "Encogerte de hombros, pedir ayuda con la mirada, aceptar condiciones injustas por pura necesidad o llorar de impotencia y cansancio."
+  },
+  {
+    "nombre": "Confiado",
+    "familia": "Alegría",
+    "categoria_afectiva": "Sentimiento",
+    "que_es": "(Alegría + seguridad absoluta) al saber que tienes las capacidades necesarias y que el entorno es favorable para lograr tus metas.",
+    "pensamiento": "\"Sé que las cosas van a salir bien porque estoy preparado, tengo las herramientas y confío plenamente en mis habilidades para lograrlo.\"",
+    "fisiologia": "Postura muy erguida pero relajada al mismo tiempo, respiración profunda, constante y una sensación de gran estabilidad en el pecho.",
+    "conducta": "Hablar con mucha claridad, tomar decisiones rápidas sin dudar, avanzar con pasos firmes hacia tu meta o sonreír con gran seguridad."
+  },
+  {
+    "nombre": "Distante",
+    "familia": "Enojo",
+    "categoria_afectiva": "Disposición / actitud afectiva",
+    "que_es": "(Enojo leve + desconexión) al decidir alejarte emocionalmente de alguien porque te lastimó, te incomoda o simplemente ya no te interesa.",
+    "pensamiento": "\"No quiero involucrarme más con esta persona ni con esta situación, así que pondré un muro invisible para proteger mis emociones y mi paz.\"",
+    "fisiologia": "Sensación de frialdad en el pecho y el estómago, con el cuerpo ligeramente inclinado hacia atrás o ladeado, marcando una barrera física.",
+    "conducta": "Evitar por completo el contacto visual, dar respuestas muy secas y cortas, cruzar los brazos o ignorar cualquier intento de acercamiento."
+  }
+]

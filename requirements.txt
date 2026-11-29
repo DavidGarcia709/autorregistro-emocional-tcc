@@ -1,0 +1,6 @@
+streamlit
+firebase-admin
+pandas
+plotly
+fpdf2
+extra-streamlit-components
